@@ -1,8 +1,7 @@
 # Menu
 
 - soep: pompoensoep
-- hoofdgerecht: stoofvlees
-  <<<<<<< HEAD
+- hoofdgerecht: pizza
 - prijs: 14 euro
 - dessert: tiramisi
 - drank: water
